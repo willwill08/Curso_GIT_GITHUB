@@ -1,2 +1,8 @@
-# Curso_GIT_GITHUB
-Curso para aprendizado de GIT e GITHUB Versão 01
+# Curso\_GIT\_GITHUB
+
+Curso para aprendizado de GIT e GITHUB
+
+
+
+Bora aprender!
+
